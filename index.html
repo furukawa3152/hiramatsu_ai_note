@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="ja">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>LINE WORKS AIノート 活用ガイド</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&family=Noto+Sans+JP:wght@400;500;700&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <div class="background-gradient"></div>
+
+    <main class="container">
+        <header class="hero">
+            <div class="badge">ひらまつ病院 委員会用</div>
+            <h1>AIノート<br>議事録作成ガイド</h1>
+            <p class="subtitle">音声から議事録を自動作成するための<br>ベストプラクティスと運用ルール</p>
+        </header>
+
+        <div class="illustration-container">
+            <img src="medical_meeting.svg" alt="医療機関の会議イメージ" class="illustration-image">
+        </div>
+
+        <section class="card preparation">
+            <div class="icon-box">
+                <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5"
+                    stroke="currentColor">
+                    <path stroke-linecap="round" stroke-linejoin="round"
+                        d="M12 18.75a6 6 0 006-6v-1.5m-6 7.5a6 6 0 01-6-6v-1.5m6 7.5v3.75m-3.75 0h7.5M12 15.75a3 3 0 01-3-3V4.5a3 3 0 116 0v8.25a3 3 0 01-3 3z" />
+                </svg>
+            </div>
+            <h2>会議前の準備</h2>
+            <ul class="check-list">
+                <li>
+                    <strong>静かな環境を選ぶ</strong>
+                    <p>ノイズは認識精度の敵です。可能な限り静かな場所を確保しましょう。</p>
+                </li>
+                <li>
+                    <strong>マイクの配置</strong>
+                    <p>参加者の声が均等に入る位置にデバイスを設置。広い会議室では集音マイク推奨。</p>
+                </li>
+            </ul>
+        </section>
+
+        <section class="card flow">
+            <div class="icon-box">
+                <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5"
+                    stroke="currentColor">
+                    <path stroke-linecap="round" stroke-linejoin="round"
+                        d="M12 6v6h4.5m4.5 0a9 9 0 11-18 0 9 9 0 0118 0z" />
+                </svg>
+            </div>
+            <h2>会議の進め方</h2>
+
+            <div class="step">
+                <span class="step-number">01</span>
+                <div class="step-content">
+                    <h3>録音の宣言</h3>
+                    <p>「これより会議を始めます。AIノートで録音・記録を行います」と明確に宣言します。</p>
+                </div>
+            </div>
+
+            <div class="step">
+                <span class="step-number">02</span>
+                <div class="step-content">
+                    <h3>発言のルール</h3>
+                    <ul>
+                        <li><strong>自己紹介:</strong> 最初に「[部署名]の[氏名]です」と名乗る。</li>
+                        <li><strong>明瞭に:</strong> 方言を避け、標準語ではっきりと。</li>
+                        <li><strong>被せない:</strong> 一人ずつ話すことを意識します。</li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="step">
+                <span class="step-number">03</span>
+                <div class="step-content">
+                    <h3>議長の役割</h3>
+                    <p>議題の区切りを明確にし、最後に必ず結論を言葉にします。</p>
+                    <div class="quote">
+                        「この件は〇〇とします」<br>
+                        「次は〇〇さんが××を行います」
+                    </div>
+                </div>
+            </div>
+
+            <div class="step highlight-step">
+                <span class="step-number">04</span>
+                <div class="step-content">
+                    <h3>ラスト5分の「議事録確認タイム」</h3>
+                    <p>会議終了前の5分間で、AIが作成したメモを全員で確認・修正し、決定事項を確定させてから終了します。</p>
+                </div>
+            </div>
+        </section>
+
+        <div class="grid-2">
+            <section class="card tips">
+                <h2>その他のコツ</h2>
+                <ul class="dot-list">
+                    <li>専門用語は会議後に修正するか、会話の中で正式名称を補足する。</li>
+                    <li>話の合間に一呼吸置き、文章の区切りを明確にする。</li>
+                </ul>
+            </section>
+
+            <section class="card post-meeting">
+                <h2>会議後の対応</h2>
+                <p>AI作成の議事録は必ず人が目を通し、誤字脱字や重要事項の抜けを最終チェックしてください。</p>
+            </section>
+        </div>
+
+        <section class="card feedback" style="margin-top: 2rem; border-color: var(--primary-color);">
+            <div class="icon-box" style="background: var(--text-secondary);">
+                <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5"
+                    stroke="currentColor">
+                    <path stroke-linecap="round" stroke-linejoin="round"
+                        d="M7.5 8.25h9m-9 3H12m-9.75 1.51c0 1.6 1.123 2.994 2.707 3.227 1.129.166 2.27.293 3.423.379.35.026.67.21.865.501L12 21l2.755-4.133a1.14 1.14 0 01.865-.501 48.172 48.172 0 003.423-.379c1.584-.233 2.707-1.626 2.707-3.228V6.741c0-1.602-1.123-2.995-2.707-3.228A48.394 48.394 0 0012 3c-2.392 0-4.744.175-7.043.513C3.373 3.746 2.25 5.14 2.25 6.741v6.018z" />
+                </svg>
+            </div>
+            <h2>運用のブラッシュアップについて</h2>
+            <p>本運用は<strong>記録委員会</strong>を通じて、実践しながら随時ブラッシュアップしていきます。</p>
+            <p style="margin-top: 1rem; font-weight: 500;">
+                お気づきの点や改善のご提案がございましたら、<br>
+                <span style="color: var(--primary-dark); font-weight: 700;">医事課 古川</span> までご連絡ください。
+            </p>
+        </section>
+
+    </main>
+</body>
+
+</html>
